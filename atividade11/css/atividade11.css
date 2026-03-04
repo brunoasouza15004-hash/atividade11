@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+main{
+    position: relative;
+    width: 90%;
+    height: 900px;
+    background-color: antiquewhite;
+    margin: auto;
+    font-family: Arial;
+}
+
+#cabecalho{
+    position: relative;
+    width: 100%;
+    height: 120px;
+    background-color: black;
+    color: white;
+    font-size: 50px;
+    justify-content: center;
+    align-items: center; /*Faz o alinhamento na vertical */
+    display: flex;
+    margin: auto;
+}
+
+#menuPrincipal{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    background-color: blue;
+    color: white;
+    font-size: 40px;
+}
+
+#menuLateral{
+    position: relative;
+    width: 17%;
+    height: 650px;
+    background-color: rgb(233, 240, 137);
+    float: left;
+    color: white;
+    font-size: 40px;
+    text-align: center;
+}
+
+section{
+    position: relative;
+    width: 66%;
+    height: 650px;
+    float: left;
+    background-color: plum;
+    color: white;
+    text-align: center;
+}
+
+#titulo{
+    position: relative;
+    width: 90%;
+    height: 40px;
+    background-color: white;
+    margin: auto;
+    color: black;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+#image1{
+    position: relative;
+    width: 90%;
+    height: 240px;
+    background-color: darkgoldenrod;
+    margin: auto;
+    margin-top: 10px;
+    font-size: 40px;
+}
+#paragrafo1{
+    position: relative;
+    width: 90%;
+    height: 120px;
+    background-color: cadetblue;
+    margin: auto;
+    margin-top: 10px;
+    text-align: justify;
+    color: black;
+}
+
+#anuncios{
+    position: relative;
+    width: 1060px;
+    height: 100px;
+    margin: auto;
+    margin-top: 45px;
+    clear: left;
+    display: flex; /*alinha os componentes dentro de uma área*/
+    align-items: center; /*Faz o alinhamento na vertical */
+    flex-direction: row; /*direção dp alinhamento em linha ou coluna com o column, between deixa nas extremidades*/
+    justify-content: space-around;
+}
+#anuncios div{
+    width: 320px;
+    height: 160px;
+    background-color: dimgrey;
+    color: white;
+    font-size: 30px;
+}
+#propagandas{
+    position: relative;
+    width: 17%;
+    height: 650px;
+    float: left;
+    background-color: fuchsia;
+    color: white;
+    font-size: 40px;
+    text-align: center;
+}
+footer{
+    position: relative;
+    width: 100%;
+    height: 80px;
+    background-color: black;
+    color: white;
+    font-size: 40px;
+    clear: left;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
